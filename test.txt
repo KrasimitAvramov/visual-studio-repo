@@ -1,1 +1,2 @@
 Това е тестов файл за Git Visual Studio упражнение.
+Промяна директно в GitHub (Remote)
